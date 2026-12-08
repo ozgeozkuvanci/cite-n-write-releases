@@ -1,6 +1,6 @@
-# Research Workspace (ResearchQuoter) sürümleri
+# Cite & Write sürümleri
 
-Bu depo yalnızca Research Workspace masaüstü programının kurulum dosyalarını barındırır; kaynak kod burada değildir.
+Bu depo yalnızca masaüstü programının kurulum dosyalarını barındırır; kaynak kod burada değildir.
 
 - İlk kurulum için [son sürümün](../../releases/latest) sayfasından `Research-Workspace-Setup-<sürüm>.exe` dosyasını indirip çalıştırın.
 - Kurulumdan sonra program yeni sürümleri kendisi indirir ve yeniden başlatmanızı önerir; tekrar kurulum dosyası indirmeniz gerekmez.
