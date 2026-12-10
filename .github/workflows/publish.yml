@@ -28,7 +28,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           tag="${GITHUB_REF_NAME#staging/}"
-          gh release create "$tag" release/* --repo "$GITHUB_REPOSITORY" --target main --title "Research Workspace ${tag#v}" --notes-file NOTES.md
+          gh release create "$tag" release/* --repo "$GITHUB_REPOSITORY" --target main --title "Cite & Write ${tag#v}" --notes-file NOTES.md
       - name: Remove staging branch
         env:
           GH_TOKEN: ${{ github.token }}
